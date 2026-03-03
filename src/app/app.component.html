@@ -1,0 +1,23 @@
+<ion-app>
+  <ion-menu side="start" menuId="m1" contentId="main">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>
+        ion menu test 
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-menu-toggle>
+    <ion-list>
+      <ion-item buttom [routerLink]="['/product-list']">
+        <ion-label>
+          main 
+        </ion-label>
+      </ion-item >
+    </ion-list>
+    </ion-menu-toggle>
+  </ion-content>
+  </ion-menu>
+  <ion-router-outlet id="main"></ion-router-outlet>
+</ion-app>
